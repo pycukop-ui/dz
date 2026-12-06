@@ -1,7 +1,0 @@
-#from config import token
-#import telebot
-#else:
-        #bot.send_message(message.chat.id, message.text)
-        #@bot.message_handler(commands=['password'])
-#def generate_password(message):
-    #bot.send_message(message.chat.id, gen_pass(10))

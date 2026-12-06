@@ -1,1 +1,0 @@
-from bot_logic import gen_pass
